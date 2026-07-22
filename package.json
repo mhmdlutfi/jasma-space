@@ -1,0 +1,33 @@
+{
+  "name": "jasmar-space",
+  "version": "1.0.0",
+  "description": "JASMAR Space — internal workspace reservation system for PT Jasa Marga (Node.js + Express + MongoDB Atlas, MVC).",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "seed": "node seeders/seed.js",
+    "seed:fresh": "node seeders/seed.js --fresh",
+    "check": "node scripts/check.js"
+  },
+  "keywords": ["jasmar", "reservation", "express", "mongodb", "mongoose", "mvc"],
+  "author": "PT Jasa Marga",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "express-validator": "^7.1.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
